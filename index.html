@@ -13,16 +13,28 @@
 	/* ===== COLOR DE FONDO ===== */
     html, body {
       width: 100%;
-      background-color: #d0b6a3; 
+
       overflow-x: hidden; 
       font-family: 'Kasei HarunoUmi', serif;
     }
 	/* ===== IMAGEN FONDO ===== */
-    body {
-      background: #d0b6a3 url("fondo.png") no-repeat center center fixed;
-      background-size: cover;
-	  padding-bottom: 10vh; /* espacio extra para scrollear */
-    }
+body {
+  background-color: #d0b6a3;
+  overflow-x: hidden;
+  font-family: 'Kaisei HarunoUmi', serif;
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: url("fondo.png") no-repeat center center;
+  background-size: cover;
+  z-index: -1;
+}
+
 
 .section {
   width: 100%;
